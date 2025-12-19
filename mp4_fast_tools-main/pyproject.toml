@@ -1,0 +1,18 @@
+[project]
+name = "mp4-fastopen"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "argparse>=1.4.0",
+    "av>=14.0.1",
+    "google-cloud>=0.34.0",
+    "icecream>=2.1.3",
+    "logging>=0.4.9.6",
+    "opencv-python>=4.10.0.84",
+    "pandas>=2.2.3",
+    "pillow>=11.1.0",
+    "pyarrow>=18.1.0",
+    "ruff>=0.8.3",
+]
